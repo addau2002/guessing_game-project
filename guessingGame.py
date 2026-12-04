@@ -1,11 +1,11 @@
-import random, copy
+import random
 
 def guess():
     select = input("""I would like to take a:
         1. Number Guess
         2. Word Guess
         3. Quit
-                   """)
+                   """) #user input error handling will be implemented later
     no_of_try = 0
     
     if select == '3':
@@ -14,7 +14,7 @@ def guess():
         print("Guess a number between 0 and 100>>>")
         number = random.randint(0, 100)
         while no_of_try != 5:
-            choice = int(input('I guess: '))
+            choice = int(input('I guess: ')) #error handling will be implemented later
             no_of_try += 1
             if choice == number:
                 print("You got it!!!")
@@ -32,7 +32,7 @@ def guess():
         words = ['money', 'bike', 'water', 'boy', 'girl', 'sun', 'moon', 'space', 'brush', 'computer']
         word = random.choice(words)
         while no_of_try != 5:
-            choice = input('I guess: ')
+            choice = input('I guess: ') #error handling will be implemented later
             no_of_try += 1
             if choice == word:
                 print('You got it!!!')
@@ -58,5 +58,8 @@ def guess():
         else:
             print(f"\n\nYou are out of tries.\nBetter luck next time!\nThen answer is {word}")
 
+#try/except error handling will be implemented later
+
 while True:
     guess()
+    
